@@ -1,0 +1,18 @@
+# Nixpacks — used by Dokploy (and Railway, Coolify, etc.)
+# https://nixpacks.com/docs/configuration/file
+#
+# In Dokploy: choose Nixpacks builder, set PORT (e.g. 3000) on the app.
+
+providers = ["node"]
+
+[variables]
+NODE_ENV = "production"
+
+[phases.install]
+cmds = ["npm ci"]
+
+[phases.build]
+cmds = ["npm run build"]
+
+[start]
+cmd = "npm run start"

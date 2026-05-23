@@ -1,0 +1,152 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+:root {
+  --background: #fafafa;
+  --foreground: #0a0a0a;
+  --zentise-blue: #0a0a0a;
+  --zentise-blue-light: #262626;
+  --zentise-red: #dc2626;
+  --zentise-muted: #64748b;
+}
+
+.dark {
+  --background: #0a0a0a;
+  --foreground: #fafafa;
+  --zentise-blue: #fafafa;
+  --zentise-blue-light: #e5e5e5;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-zentise-blue: var(--zentise-blue);
+  --color-zentise-blue-light: var(--zentise-blue-light);
+  --color-zentise-red: #dc2626;
+  --font-sans: var(--font-inter);
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-inter), system-ui, sans-serif;
+}
+
+html {
+  scroll-padding-top: 5.5rem;
+}
+
+@keyframes float-soft {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-6px);
+  }
+}
+
+@keyframes shimmer-line {
+  0% {
+    background-position: 0% 50%;
+  }
+  100% {
+    background-position: 200% 50%;
+  }
+}
+
+.animate-float-soft {
+  animation: float-soft 5s ease-in-out infinite;
+}
+
+.animate-shimmer-line {
+  background: linear-gradient(
+    90deg,
+    transparent,
+    rgba(15, 60, 140, 0.12),
+    transparent
+  );
+  background-size: 200% 100%;
+  animation: shimmer-line 4s linear infinite;
+}
+
+.dark .animate-shimmer-line {
+  background: linear-gradient(
+    90deg,
+    transparent,
+    rgba(220, 38, 38, 0.08),
+    transparent
+  );
+  background-size: 200% 100%;
+}
+
+@keyframes hero-wash {
+  0%,
+  100% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+}
+
+.animate-hero-wash {
+  background: linear-gradient(
+    95deg,
+    rgba(15, 60, 140, 0.06),
+    rgba(255, 255, 255, 0),
+    rgba(220, 38, 38, 0.05),
+    rgba(15, 60, 140, 0.05)
+  );
+  background-size: 220% 100%;
+  animation: hero-wash 16s ease-in-out infinite;
+}
+
+.dark .animate-hero-wash {
+  background: linear-gradient(
+    95deg,
+    rgba(220, 38, 38, 0.08),
+    rgba(10, 10, 10, 0),
+    rgba(250, 250, 250, 0.04),
+    rgba(220, 38, 38, 0.06)
+  );
+  background-size: 220% 100%;
+}
+
+@keyframes hero-border-flow {
+  0%,
+  100% {
+    transform: translateX(-15%);
+    opacity: 0.5;
+  }
+  50% {
+    transform: translateX(15%);
+    opacity: 1;
+  }
+}
+
+.animate-hero-border-flow {
+  animation: hero-border-flow 12s ease-in-out infinite;
+}
+
+/** Left soft red wash on cards */
+.card-red-hue-left {
+  background-image: linear-gradient(
+    90deg,
+    rgb(254 226 226 / 0.55) 0%,
+    rgb(254 242 242 / 0.28) 18%,
+    rgb(255 255 255) 30%,
+    rgb(255 255 255) 100%
+  );
+}
+
+.dark .card-red-hue-left {
+  background-image: linear-gradient(
+    90deg,
+    rgb(127 29 29 / 0.35) 0%,
+    rgb(23 23 23 / 0.9) 28%,
+    rgb(10 10 10) 45%,
+    rgb(10 10 10) 100%
+  );
+}
