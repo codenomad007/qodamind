@@ -6,9 +6,9 @@ export function SiteFooter() {
   const hasSocial = Boolean(SOCIAL_LINKEDIN || SOCIAL_X);
 
   return (
-    <footer className="mt-auto border-t border-neutral-200 bg-white dark:border-neutral-800 dark:bg-neutral-950">
+    <footer className="mt-auto border-t border-neutral-200 bg-white dark:border-qodamind-indigo-muted/30 dark:bg-neutral-950/80">
       <div className="mx-auto max-w-6xl px-4 py-14 sm:px-6 lg:px-8">
-        <div className="rounded-2xl border border-neutral-200 bg-neutral-50/80 px-6 py-10 dark:border-neutral-800 dark:bg-neutral-900/40 sm:px-10">
+        <div className="rounded-2xl border border-neutral-200 bg-neutral-50/80 px-6 py-10 dark:border-qodamind-violet/15 dark:bg-qodamind-indigo/[0.06] sm:px-10">
           <h2 className="text-xl font-semibold tracking-tight text-neutral-900 dark:text-white sm:text-2xl">
             Ready to build something brilliant?
           </h2>
@@ -59,7 +59,7 @@ export function SiteFooter() {
           <div className="mt-8 flex flex-wrap gap-3">
             <Link
               href="/contact"
-              className="inline-flex rounded-lg bg-zentise-red px-5 py-2.5 text-sm font-semibold text-white transition hover:bg-red-700"
+              className="inline-flex rounded-lg bg-zentise-red px-5 py-2.5 text-sm font-semibold text-white transition hover:bg-qodamind-indigo"
             >
               Contact us
             </Link>

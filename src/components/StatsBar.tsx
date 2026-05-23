@@ -32,7 +32,7 @@ export function StatsBar() {
           }}
           transition={{ duration: 0.45, ease: [0.22, 1, 0.36, 1] }}
           whileHover={{ scale: 1.02 }}
-          className="rounded-xl border border-neutral-200/80 bg-white px-5 py-4 shadow-sm dark:border-neutral-700 dark:bg-neutral-900"
+          className="rounded-xl border border-neutral-200/80 bg-white px-5 py-4 shadow-sm dark:border-qodamind-violet/12 dark:bg-qodamind-indigo/[0.05]"
         >
           <p className="text-3xl font-semibold tracking-tight text-neutral-900 dark:text-white">
             {s.value}

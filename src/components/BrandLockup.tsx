@@ -11,15 +11,18 @@ export function BrandLockup({ size = "header", className = "" }: Props) {
   return (
     <Link
       href="/"
-      className={`flex items-center gap-2.5 font-semibold text-neutral-900 dark:text-white ${className}`}
+      className={`flex items-center gap-2 font-semibold ${className}`}
     >
-      <Logo className={isHeader ? "h-9 w-9 shrink-0" : "h-8 w-8 shrink-0"} />
+      <Logo className={isHeader ? "h-6 w-auto sm:h-7" : "h-5 w-auto"} />
       <span className="flex flex-col leading-tight">
-        <span className={isHeader ? "text-lg tracking-tight" : "text-base tracking-tight"}>
-          qodamind
+        <span
+          className={`tracking-tight ${isHeader ? "text-lg" : "text-base"}`}
+        >
+          <span className="text-qodamind-indigo dark:text-[var(--logo-ring)]">qoda</span>
+          <span className="text-qodamind-violet dark:text-[var(--logo-accent)]">mind</span>
         </span>
         <span
-          className={`font-normal tracking-wide text-neutral-600 dark:text-neutral-400 ${
+          className={`font-normal tracking-wide text-neutral-600 dark:text-qodamind-violet-soft/70 ${
             isHeader ? "text-[9px] sm:text-[10px]" : "text-[8px] sm:text-[9px]"
           }`}
         >

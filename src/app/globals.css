@@ -5,25 +5,41 @@
 :root {
   --background: #fafafa;
   --foreground: #0a0a0a;
-  --zentise-blue: #0a0a0a;
-  --zentise-blue-light: #262626;
-  --zentise-red: #dc2626;
+  --qodamind-indigo: #2c2a72;
+  --qodamind-violet: #8c7ae6;
+  --qodamind-indigo-light: #363388;
+  --qodamind-indigo-muted: #4a4680;
+  --qodamind-violet-muted: #6e66c8;
+  --qodamind-violet-soft: #b8b0f8;
+  --zentise-blue: #2c2a72;
+  --zentise-blue-light: #4a468f;
+  --zentise-red: #8c7ae6;
   --zentise-muted: #64748b;
+  --logo-ring: #2c2a72;
+  --logo-accent: #8c7ae6;
 }
 
 .dark {
   --background: #0a0a0a;
   --foreground: #fafafa;
-  --zentise-blue: #fafafa;
-  --zentise-blue-light: #e5e5e5;
+  --zentise-blue: #2c2a72;
+  --zentise-blue-light: #4a468f;
+  --logo-ring: #6561a0;
+  --logo-accent: #9690ea;
 }
 
 @theme inline {
   --color-background: var(--background);
   --color-foreground: var(--foreground);
+  --color-qodamind-indigo: #2c2a72;
+  --color-qodamind-indigo-light: #363388;
+  --color-qodamind-indigo-muted: #4a4680;
+  --color-qodamind-violet: #8c7ae6;
+  --color-qodamind-violet-muted: #6e66c8;
+  --color-qodamind-violet-soft: #b8b0f8;
   --color-zentise-blue: var(--zentise-blue);
   --color-zentise-blue-light: var(--zentise-blue-light);
-  --color-zentise-red: #dc2626;
+  --color-zentise-red: var(--zentise-red);
   --font-sans: var(--font-inter);
 }
 
@@ -31,6 +47,13 @@ body {
   background: var(--background);
   color: var(--foreground);
   font-family: var(--font-inter), system-ui, sans-serif;
+}
+
+.dark body {
+  background:
+    radial-gradient(ellipse 90% 55% at 50% -15%, rgb(140 122 230 / 0.07), transparent 55%),
+    radial-gradient(ellipse 70% 45% at 100% 100%, rgb(44 42 114 / 0.1), transparent 50%),
+    #0a0a0a;
 }
 
 html {
@@ -64,7 +87,7 @@ html {
   background: linear-gradient(
     90deg,
     transparent,
-    rgba(15, 60, 140, 0.12),
+    rgba(140, 122, 230, 0.14),
     transparent
   );
   background-size: 200% 100%;
@@ -75,7 +98,7 @@ html {
   background: linear-gradient(
     90deg,
     transparent,
-    rgba(220, 38, 38, 0.08),
+    rgba(140, 122, 230, 0.12),
     transparent
   );
   background-size: 200% 100%;
@@ -94,10 +117,10 @@ html {
 .animate-hero-wash {
   background: linear-gradient(
     95deg,
-    rgba(15, 60, 140, 0.06),
+    rgba(44, 42, 114, 0.08),
     rgba(255, 255, 255, 0),
-    rgba(220, 38, 38, 0.05),
-    rgba(15, 60, 140, 0.05)
+    rgba(140, 122, 230, 0.07),
+    rgba(44, 42, 114, 0.06)
   );
   background-size: 220% 100%;
   animation: hero-wash 16s ease-in-out infinite;
@@ -106,10 +129,10 @@ html {
 .dark .animate-hero-wash {
   background: linear-gradient(
     95deg,
-    rgba(220, 38, 38, 0.08),
-    rgba(10, 10, 10, 0),
+    rgba(140, 122, 230, 0.1),
+    rgba(44, 42, 114, 0),
     rgba(250, 250, 250, 0.04),
-    rgba(220, 38, 38, 0.06)
+    rgba(140, 122, 230, 0.08)
   );
   background-size: 220% 100%;
 }
@@ -130,12 +153,12 @@ html {
   animation: hero-border-flow 12s ease-in-out infinite;
 }
 
-/** Left soft red wash on cards */
+/** Left soft violet wash on cards */
 .card-red-hue-left {
   background-image: linear-gradient(
     90deg,
-    rgb(254 226 226 / 0.55) 0%,
-    rgb(254 242 242 / 0.28) 18%,
+    rgb(140 122 230 / 0.18) 0%,
+    rgb(140 122 230 / 0.08) 18%,
     rgb(255 255 255) 30%,
     rgb(255 255 255) 100%
   );
@@ -144,9 +167,9 @@ html {
 .dark .card-red-hue-left {
   background-image: linear-gradient(
     90deg,
-    rgb(127 29 29 / 0.35) 0%,
-    rgb(23 23 23 / 0.9) 28%,
-    rgb(10 10 10) 45%,
+    rgb(140 122 230 / 0.14) 0%,
+    rgb(44 42 114 / 0.2) 16%,
+    rgb(23 23 23 / 0.95) 32%,
     rgb(10 10 10) 100%
   );
 }

@@ -52,7 +52,7 @@ export function HeroHome({ slide = false }: Props) {
               <button
                 type="button"
                 onClick={openModal}
-                className="inline-flex items-center justify-center rounded-lg bg-zentise-red px-5 py-3 text-sm font-semibold text-white shadow-sm transition hover:bg-red-700"
+                className="inline-flex items-center justify-center rounded-lg bg-zentise-red px-5 py-3 text-sm font-semibold text-white shadow-sm transition hover:bg-qodamind-indigo"
               >
                 Get a free consultation
               </button>

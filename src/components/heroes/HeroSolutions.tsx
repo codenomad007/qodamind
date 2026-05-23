@@ -46,7 +46,7 @@ export function HeroSolutions() {
             <button
               type="button"
               onClick={openModal}
-              className="inline-flex items-center justify-center rounded-lg bg-zentise-red px-5 py-3 text-sm font-semibold text-white shadow-sm transition hover:bg-red-700"
+              className="inline-flex items-center justify-center rounded-lg bg-zentise-red px-5 py-3 text-sm font-semibold text-white shadow-sm transition hover:bg-qodamind-indigo"
             >
               Plan your roadmap
             </button>

@@ -42,7 +42,7 @@ export function ConsultationModal() {
         >
           <button
             type="button"
-            className="absolute inset-0 bg-neutral-950/70 backdrop-blur-sm dark:bg-black/80"
+            className="absolute inset-0 bg-neutral-950/70 backdrop-blur-sm dark:bg-neutral-950/85"
             onClick={closeModal}
             aria-label="Close dialog"
           />

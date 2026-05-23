@@ -245,7 +245,7 @@ export function LeadForm({
       <button
         type="submit"
         disabled={status === "sending"}
-        className="mt-4 w-full rounded-lg bg-zentise-red py-3 text-sm font-semibold text-white transition hover:bg-red-700 disabled:cursor-not-allowed disabled:opacity-60"
+        className="mt-4 w-full rounded-lg bg-zentise-red py-3 text-sm font-semibold text-white transition hover:bg-qodamind-indigo disabled:cursor-not-allowed disabled:opacity-60"
       >
         {status === "sending" ? "Sending…" : compact ? "Request a call" : "Send message"}
       </button>

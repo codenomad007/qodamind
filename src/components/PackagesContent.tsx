@@ -90,7 +90,7 @@ export function PackagesContent() {
               <button
                 type="button"
                 onClick={openModal}
-                className="inline-flex items-center justify-center rounded-lg bg-zentise-red px-5 py-3 text-sm font-semibold text-white shadow-sm transition hover:bg-red-700"
+                className="inline-flex items-center justify-center rounded-lg bg-zentise-red px-5 py-3 text-sm font-semibold text-white shadow-sm transition hover:bg-qodamind-indigo"
               >
                 Discuss requirements
               </button>
@@ -141,7 +141,7 @@ export function PackagesContent() {
                 y: -6,
                 transition: { type: "spring", stiffness: 400, damping: 22 },
               }}
-              className="group relative flex flex-col overflow-hidden rounded-2xl border border-neutral-200 bg-white p-8 shadow-sm transition-shadow duration-300 hover:border-zentise-red/35 hover:shadow-lg hover:shadow-zentise-red/5 dark:border-neutral-700 dark:bg-neutral-900 dark:hover:border-zentise-red/40 dark:hover:shadow-red-950/20"
+              className="group relative flex flex-col overflow-hidden rounded-2xl border border-neutral-200 bg-white p-8 shadow-sm transition-shadow duration-300 hover:border-zentise-red/35 hover:shadow-lg hover:shadow-zentise-red/5 dark:border-neutral-700 dark:bg-neutral-900 dark:hover:border-zentise-red/40 dark:hover:shadow-qodamind-indigo/30"
             >
               <div className="pointer-events-none absolute -right-20 -top-20 h-40 w-40 rounded-full bg-zentise-red/5 blur-3xl transition-opacity group-hover:opacity-100 dark:bg-zentise-red/10" />
               <div className="relative">
@@ -186,7 +186,7 @@ export function PackagesContent() {
             y: -4,
             transition: { type: "spring", stiffness: 400, damping: 22 },
           }}
-          className="group relative mt-10 flex flex-col overflow-hidden rounded-2xl border border-dashed border-zentise-red/35 bg-gradient-to-br from-white to-neutral-50 p-8 shadow-sm transition-shadow duration-300 hover:border-zentise-red/50 hover:shadow-lg hover:shadow-zentise-red/5 dark:from-neutral-900 dark:to-neutral-950 dark:hover:border-zentise-red/45 dark:hover:shadow-red-950/20"
+          className="group relative mt-10 flex flex-col overflow-hidden rounded-2xl border border-dashed border-zentise-red/35 bg-gradient-to-br from-white to-neutral-50 p-8 shadow-sm transition-shadow duration-300 hover:border-zentise-red/50 hover:shadow-lg hover:shadow-zentise-red/5 dark:from-neutral-950 dark:to-neutral-950 dark:hover:border-zentise-red/45 dark:hover:shadow-qodamind-indigo/30"
         >
           <div className="pointer-events-none absolute -right-16 -top-16 h-36 w-36 rounded-full bg-zentise-red/10 blur-3xl dark:bg-zentise-red/15" />
           <div className="relative">

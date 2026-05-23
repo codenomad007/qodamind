@@ -25,7 +25,7 @@ function NavLink({
         className={
           active
             ? "text-zentise-red"
-            : "text-neutral-700 dark:text-neutral-200 group-hover:text-neutral-900 dark:group-hover:text-white"
+            : "text-neutral-700 dark:text-neutral-200 group-hover:text-neutral-900 dark:group-hover:text-qodamind-violet-soft"
         }
       >
         {children}
@@ -51,7 +51,7 @@ export function SiteHeader() {
       initial={{ y: -12, opacity: 0 }}
       animate={{ y: 0, opacity: 1 }}
       transition={{ duration: 0.45, ease: [0.22, 1, 0.36, 1] }}
-      className="sticky top-0 z-50 border-b border-neutral-200/80 bg-white/90 backdrop-blur-md dark:border-neutral-800/80 dark:bg-neutral-950/90"
+      className="sticky top-0 z-50 border-b border-neutral-200/80 bg-white/90 backdrop-blur-md dark:border-qodamind-violet/15 dark:bg-neutral-950/85"
     >
       <div className="mx-auto flex h-[4.25rem] max-w-6xl items-center justify-between gap-3 px-4 sm:gap-4 sm:px-6 lg:px-8">
         <div className="flex min-w-0 flex-1 items-center gap-2 sm:gap-3">
@@ -76,7 +76,7 @@ export function SiteHeader() {
           <button
             type="button"
             onClick={openModal}
-            className="hidden rounded-lg border border-zentise-red/35 bg-zentise-red px-3 py-2 text-xs font-semibold uppercase tracking-wider text-white shadow-sm transition hover:bg-red-700 sm:inline-flex"
+            className="hidden rounded-lg border border-zentise-red/35 bg-zentise-red px-3 py-2 text-xs font-semibold uppercase tracking-wider text-white shadow-sm transition hover:bg-qodamind-indigo sm:inline-flex"
           >
             Requirements
           </button>
