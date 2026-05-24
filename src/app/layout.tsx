@@ -18,6 +18,10 @@ export const metadata: Metadata = {
   },
   description:
     "Mindful ideas. Intelligent solutions. qodamind builds web, mobile, full-stack, custom ERP, and Gen AI with end-to-end ownership and agile delivery.",
+  icons: {
+    icon: "/logo2.png",
+    apple: "/logo2.png",
+  },
 };
 
 export default function RootLayout({
